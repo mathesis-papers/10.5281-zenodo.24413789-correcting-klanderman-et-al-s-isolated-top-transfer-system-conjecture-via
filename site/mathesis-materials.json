@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "klanderman-conjecture-4-2",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/klanderman-conjecture-4-2",
-  "site_url": "https://papers.trureturing.org/klanderman-conjecture-4-2/",
   "doi": "10.5281/zenodo.24413790",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/klanderman-conjecture-4-2",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/klanderman-conjecture-4-2/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "klanderman-conjecture-4-2"
 }
